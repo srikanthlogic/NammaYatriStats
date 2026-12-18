@@ -2,6 +2,12 @@
     "results": {
         "sharedData": [
             {
+                "data": "Files and docs",
+                "optional": false,
+                "purpose": "App functionality",
+                "type": "Files and docs"
+            },
+            {
                 "data": "Approximate location",
                 "optional": false,
                 "purpose": "Analytics",
@@ -12,12 +18,6 @@
                 "optional": false,
                 "purpose": "Analytics",
                 "type": "Location"
-            },
-            {
-                "data": "Files and docs",
-                "optional": false,
-                "purpose": "App functionality",
-                "type": "Files and docs"
             },
             {
                 "data": "Phone number",
@@ -34,6 +34,18 @@
                 "type": "Device or other IDs"
             },
             {
+                "data": "Files and docs",
+                "optional": true,
+                "purpose": "App functionality, Developer communications",
+                "type": "Files and docs"
+            },
+            {
+                "data": "Contacts",
+                "optional": true,
+                "purpose": "App functionality, Fraud prevention, security, and compliance, Personalization",
+                "type": "Contacts"
+            },
+            {
                 "data": "Emails",
                 "optional": true,
                 "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Fraud prevention, security, and compliance, Account management",
@@ -44,12 +56,6 @@
                 "optional": true,
                 "purpose": "App functionality, Account management",
                 "type": "Messages"
-            },
-            {
-                "data": "Files and docs",
-                "optional": true,
-                "purpose": "App functionality, Developer communications",
-                "type": "Files and docs"
             },
             {
                 "data": "Name",
@@ -74,12 +80,6 @@
                 "optional": false,
                 "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
                 "type": "Personal info"
-            },
-            {
-                "data": "Contacts",
-                "optional": true,
-                "purpose": "App functionality, Fraud prevention, security, and compliance, Personalization",
-                "type": "Contacts"
             }
         ],
         "securityPractices": [
