@@ -10,12 +10,6 @@
         ],
         "collectedData": [
             {
-                "data": "SMS or MMS",
-                "optional": true,
-                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
-                "type": "Messages"
-            },
-            {
                 "data": "Crash logs",
                 "optional": false,
                 "purpose": "Analytics",
@@ -34,6 +28,12 @@
                 "type": "App info and performance"
             },
             {
+                "data": "Contacts",
+                "optional": true,
+                "purpose": "App functionality, Personalization, Account management",
+                "type": "Contacts"
+            },
+            {
                 "data": "Phone number",
                 "optional": false,
                 "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance",
@@ -46,10 +46,10 @@
                 "type": "Device or other IDs"
             },
             {
-                "data": "Contacts",
+                "data": "SMS or MMS",
                 "optional": true,
-                "purpose": "App functionality, Personalization, Account management",
-                "type": "Contacts"
+                "purpose": "App functionality, Analytics, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management",
+                "type": "Messages"
             }
         ],
         "securityPractices": [
